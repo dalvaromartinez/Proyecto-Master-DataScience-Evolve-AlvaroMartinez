@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# System
+.DS_Store
+Thumbs.db
+
+# Large / temporary files
+*.zip
+*.rar
+*.7z
