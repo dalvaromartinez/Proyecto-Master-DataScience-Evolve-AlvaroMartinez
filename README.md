@@ -59,7 +59,6 @@ FarmaStock AI aborda este contexto desde una perspectiva académica y técnica, 
 
 ## Arquitectura
 
-![RAG architecture](assets/architecture.png)
 
 El flujo principal del sistema es:
 
